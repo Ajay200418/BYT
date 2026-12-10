@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookYourTours Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">BYT</div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            &#9776;
+        </div>
+
+        <nav id="navbar">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact-us">Contact</a>
+        </nav>
+        <input type="text" id="search" placeholder="Search places...">
+        <button id="signinBtn" onclick="window.location.href='login.html'">
+            Sign In
+        </button>
+        <button id="bookBtn" onclick="window.location.href='book.html'">
+            Book Now
+        </button>
+    </header>
+
+    <section class="hero" id="hero">
+        <img class="bg-img" src="https://i.pinimg.com/originals/73/70/00/737000df4b8e04719d38b1b4537ebad2.jpg">
+        <div class="overlay">
+            <h1 id="heroTitle">Welcome to <i><span>BookyourTours</span></i></h1>
+            <p>Get Ready to Fly</p>
+            <button id="bookBtn">Book Now</button>
+        </div>
+    </section>
+    <section class="about" id="about">
+
+        <h1 class="heading">About Us</h1>
+
+        <p class="para">
+            Welcome to <strong>BookYourTours</strong>, your trusted travel companion for unforgettable journeys.
+            We help travelers discover breathtaking destinations, exciting adventures, and memorable experiences
+            across the world.
+        </p>
+
+        <p class="para">
+            Whether you're planning a family vacation, a romantic honeymoon, a solo adventure, or a business trip,
+            our carefully designed tour packages cater to every traveler's needs. We partner with trusted airlines,
+            hotels, and local guides to ensure a safe, comfortable, and enjoyable travel experience.
+        </p>
+
+        <p class="para">
+            Our mission is to make travel simple, affordable, and accessible. From booking flights and hotels to
+            planning sightseeing tours, we take care of every detail so you can focus on creating lasting memories.
+        </p>
+
+        <p class="para">
+            At <span class="spa">BookYourTours</span>, customer satisfaction is our highest priority. With secure
+            online booking, 24/7 customer support, experienced travel experts, and competitive pricing, we are
+            committed to making every trip smooth and hassle-free.
+        </p>
+
+    </section>
+    <section class="featured" id="services">
+        <h2>Our Services - Popular Tour Packages</h2>
+        <div class="card-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="Paris">
+                <div class="card-content">
+                    <h3>Paris Tour</h3>
+                    <p>Explore the Eiffel Tower, museums, and beautiful streets of Paris.</p>
+                    <button id="bookBtn" onclick="window.location.href='book.html'">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600" alt="London">
+                <div class="card-content">
+                    <h3>London Tour</h3>
+                    <p>Visit Big Ben, Tower Bridge, and experience British culture.</p>
+                    <button id="bookBtn" onclick="window.location.href='book.html'">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=600" alt="Dubai">
+                <div class="card-content">
+                    <h3>Dubai Tour</h3>
+                    <p>Enjoy luxury shopping, desert safari, and the Burj Khalifa.</p>
+                    <button id="bookBtn" onclick="window.location.href='book.html'">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://thetravelscribes.com/wp-content/uploads/2020/06/Cologne-Cathedral-Iconic-Buildings-and-Germany-Landmarks.jpg" alt="Paris">
+                <div class="card-content">
+                    <h3>Germany Tour</h3>
+                    <p>Explore the castle, museums, and beautiful streets of Germany.</p>
+                    <button id="bookBtn" onclick="window.location.href='book.html'">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://www.kevmrc.com/wp-content/uploads/2021/07/42-most-famous-landmarks-in-spain.jpg" alt="Paris">
+                <div class="card-content">
+                    <h3>Spain Tour</h3>
+                    <p>Explore the Plaza de espana,beautiful streets of Spain.</p>
+                    <button id="bookBtn" onclick="window.location.href='book.html'">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://wallpaperaccess.com/full/1564416.jpg" alt="Paris">
+                <div class="card-content">
+                    <h3>Australia Tour</h3>
+                    <p>Explore the Great Barrier Reef, Daintree Rainforest,Iconic Animals.</p>
+                    <button id="bookBtn" onclick="window.location.href='book.html'">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="quick-links">
+                <h3>Quick Links</h3>
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact-us">Contact-Us</a>
+            </div>
+            <div class="contact-us" id="contact-us">
+                <h3>Contact Us</h3>
+                <form>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                    <textarea id="message" rows="5" placeholder="Enter your message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </div>
+        <div class="social-icons">
+            <img  class="cdn-icons-png" src="https://cdn-icons-png.flaticon.com/128/1384/1384031.png">
+            <img class="cdn-icons-png" src="https://cdn-icons-png.flaticon.com/128/5969/5969020.png">
+            <img class="cdn-icons-png" src="https://cdn-icons-png.flaticon.com/128/1077/1077041.png">
+        </div>
+        <hr>
+        <p class="copy">
+            &copy; 2026 BookYourTours. All Rights Reserved.
+        </p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

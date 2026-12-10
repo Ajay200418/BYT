@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Tour</title>
+    <link rel="stylesheet" href="css/book.css">
+</head>
+
+<body>
+    <div class="booking-container">
+        <h1>Book Your Dream Tour</h1>
+
+        <form id="bookingForm">
+            <input type="text" id="fullname" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <label style="color: rgb(54, 133, 236);">Select Tour Package</label>
+            <select id="destination" onchange="updateAmount()" required>
+                <option value="">Select Destination</option>
+                <option value="250000">Paris - ₹2,50,000</option>
+                <option value="200000">London - ₹2,00,000</option>
+                <option value="180000">Germany - ₹1,80,000</option>
+                <option value="300000">Dubai - ₹3,00,000</option>
+                <option value="350000">Spain - ₹3,50,000</option>
+                <option value="400000">Australia - ₹4,00,000</option>
+            </select>
+
+            <label style="color: rgb(54, 133, 236);">Package Amount</label>
+
+            <input type="text" id="amount" placeholder="Amount" readonly>
+            <input type="date" id="departure" required>
+            <input type="number" id="people" placeholder="Number of Travelers" required>
+            <textarea id="message" rows="4" placeholder="Special Requests"></textarea>
+            <button type="submit">Confirm Booking</button>
+        </form>
+    </div>
+    <script src="js/book.js"></script>
+</body>
+
+</html>
